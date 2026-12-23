@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Password Guard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body> 
+    <div class="floating-background">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">🔐 Password Guard</div>
+        <p>Password Strength & Security Analyzer</p>
+    </header>
+
+
+    <!-- Main Application -->
+    <main class="container">
+
+        <!-- Password Checker -->
+        <section class="checker-card">
+
+            <h1>Check Your Password</h1>
+
+            <p class="subtitle">
+                Analyze your password and improve its security.
+            </p>
+
+            <div class="password-box">
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter your password"
+                >
+
+                <button id="togglePassword">👁️</button>
+
+            </div>
+
+            <button class="check-btn" id="checkBtn">
+                Check Password
+            </button>
+
+        </section>
+
+
+        <!-- Results -->
+        <section class="results" id="results">
+
+            <!-- Score -->
+            <div class="result-card">
+
+                <h2>📊 Your Score</h2>
+
+                <div class="score" id="score">
+                    0/100
+                </div>
+
+                <div class="strength" id="strength">
+                    —
+                </div>
+
+                <div class="progress-container">
+                    <div
+                        class="progress-bar"
+                        id="progressBar">
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- Analysis -->
+            <div class="result-card">
+
+                <h2>🔎 Analysis</h2>
+
+                <ul id="analysisList">
+
+                    <li>Enter a password to begin.</li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- Feedback -->
+            <div class="result-card">
+
+                <h2>💡 Feedback</h2>
+
+                <p id="feedback">
+                    Your password analysis will appear here.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Password Generator -->
+        <section class="generator">
+
+            <h2>🔑 Need a Strong Password?</h2>
+
+            <p>
+                Generate a secure password automatically.
+            </p>
+
+            <button class="generate-btn" id="generateBtn">
+                Generate Password
+            </button>
+
+            
+               <div class="generated-password-container">
+
+    <div id="generatedPassword" class="generated-password"></div>
+
+    <button id="copyBtn" class="copy-btn">
+        📋 COPY
+    </button>
+
+</div>
+            
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            🔒 Educational Cybersecurity Project
+        </p>
+    </footer>
+    <!-- Celebration -->
+<div id="celebration" class="celebration hidden">
+    <div class="celebration-box">
+        <div id="celebrationEmoji">🎉</div>
+        <h2 id="celebrationTitle">GREAT JOB!</h2>
+        <p id="celebrationMessage">
+            Your password is highly secure!
+        </p>
+    </div>
+</div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
